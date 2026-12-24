@@ -1,0 +1,24 @@
+MI MANTENIMIENTO — GitHub Pages (V4)
+
+INSTALAR EN GITHUB
+1. Descomprime este ZIP. Todos los archivos están en la raíz.
+2. Crea un repositorio nuevo en GitHub. Por ejemplo: Mi-Mantenimiento.
+3. Sube todos los archivos descomprimidos directamente a la raíz, no el ZIP.
+4. En Settings > Pages, elige Deploy from a branch, main y /(root). Guarda.
+5. Cuando aparezca la dirección de tu página, ábrela desde Safari.
+6. Compartir > Añadir a pantalla de inicio. En Chrome o Edge, usa Instalar aplicación.
+
+GUARDADO
+Los cambios confirmados se guardan automáticamente en el navegador o aplicación
+instalada. No necesitas una cuenta adicional. La última copia anterior se
+conserva localmente si hay espacio. El indicador de guardado informa de problemas.
+El programa funciona sin conexión después de la primera carga completa en HTTPS.
+No hay sincronización entre dispositivos. Borrar datos del navegador puede
+borrar también el historial y la copia local. Exporta JSON periódicamente.
+
+MIGRAR DESDE LA VERSIÓN ANTERIOR
+Antes de cambiar de enlace, abre la aplicación anterior, entra en Datos y
+descarga una copia JSON. En el enlace nuevo entra en Datos > Importar copia.
+Si instalas en pantalla de inicio y los datos no aparecen, importa la copia
+desde la aplicación instalada. No subas el JSON a GitHub.
+El ZIP contiene únicamente el código y los iconos, no tus máquinas ni registros.
