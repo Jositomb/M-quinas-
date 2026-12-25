@@ -1,24 +1,23 @@
-MI MANTENIMIENTO — GitHub Pages (V4)
+MI MANTENIMIENTO — GitHub Pages V5 Compacta
 
-INSTALAR EN GITHUB
-1. Descomprime este ZIP. Todos los archivos están en la raíz.
-2. Crea un repositorio nuevo en GitHub. Por ejemplo: Mi-Mantenimiento.
-3. Sube todos los archivos descomprimidos directamente a la raíz, no el ZIP.
-4. En Settings > Pages, elige Deploy from a branch, main y /(root). Guarda.
-5. Cuando aparezca la dirección de tu página, ábrela desde Safari.
-6. Compartir > Añadir a pantalla de inicio. En Chrome o Edge, usa Instalar aplicación.
+ACTUALIZACIÓN
+1. Antes de actualizar, abre la aplicación actual y descarga una copia JSON en Datos.
+2. Descomprime este ZIP e incorpora sus archivos a la raíz del mismo repositorio
+   GitHub Pages, sustituyendo los anteriores.
+3. No cambies la dirección del sitio: así el navegador conserva los datos locales.
+4. Abre de nuevo el enlace y actualiza la página. Si usas la aplicación instalada,
+   ciérrala y vuelve a abrirla con conexión.
+
+NOVEDADES
+- Tarjetas compactas: 3 columnas en móviles de ancho habitual, 4-5 en pantallas
+  más grandes, con adaptación a pantallas estrechas.
+- Fichas desplegables reducidas, datos de la máquina accesibles en un segundo
+  desplegable y botones para editar, programar reparaciones y consultar historial.
+- Colores según estado, progreso y quincenas.
+- Todos los registros, equipos y trabajos mantienen el formato anterior.
 
 GUARDADO
 Los cambios confirmados se guardan automáticamente en el navegador o aplicación
-instalada. No necesitas una cuenta adicional. La última copia anterior se
-conserva localmente si hay espacio. El indicador de guardado informa de problemas.
-El programa funciona sin conexión después de la primera carga completa en HTTPS.
-No hay sincronización entre dispositivos. Borrar datos del navegador puede
-borrar también el historial y la copia local. Exporta JSON periódicamente.
-
-MIGRAR DESDE LA VERSIÓN ANTERIOR
-Antes de cambiar de enlace, abre la aplicación anterior, entra en Datos y
-descarga una copia JSON. En el enlace nuevo entra en Datos > Importar copia.
-Si instalas en pantalla de inicio y los datos no aparecen, importa la copia
-desde la aplicación instalada. No subas el JSON a GitHub.
+instalada. No necesitas una cuenta adicional. No se sincronizan entre dispositivos.
+Exporta copias JSON regularmente. No subas tus copias JSON a GitHub.
 El ZIP contiene únicamente el código y los iconos, no tus máquinas ni registros.

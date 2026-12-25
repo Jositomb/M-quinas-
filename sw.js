@@ -1,6 +1,6 @@
 /* Offline shell, local data is kept separately in browser storage. */
 const prefix='mi-mantenimiento-'+new URL(self.registration.scope).pathname+'-';
-const cacheName=prefix+'v4';
+const cacheName=prefix+'v5';
 const base=new URL(self.registration.scope);
 const assets=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'].map(x=>new URL(x,base).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(assets)).then(()=>self.skipWaiting())));
