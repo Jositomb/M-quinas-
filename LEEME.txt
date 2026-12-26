@@ -1,6 +1,9 @@
-MI MANTENIMIENTO · V7
-1. En tu aplicación actual, entra en Datos y exporta una copia JSON de seguridad.
-2. Descomprime este ZIP y sube los archivos a la raíz del mismo repositorio GitHub, sustituyendo los anteriores.
-3. Conserva el mismo enlace GitHub Pages. Espera al despliegue y vuelve a abrir la aplicación; si sigue mostrando la versión anterior, ciérrala y vuelve a abrirla.
-Los datos se guardan automáticamente en el navegador de cada dispositivo. No borres los datos de Safari.
-Novedades: selector de mes compacto, selección directa de año y mes, filtro Sin tareas y acceso rápido para programar trabajos.
+MI MANTENIMIENTO · V8 — GUARDADO SEGURO
+Antes de actualizar, entra en Datos y descarga una copia JSON de seguridad.
+Descomprime el ZIP y sube los archivos a la raíz del mismo repositorio GitHub, sustituyendo los anteriores.
+Mantén el mismo enlace GitHub Pages. Espera al despliegue y abre la aplicación con internet.
+Cada cambio confirmado se guarda automáticamente en el navegador; se mantienen hasta 20 versiones en IndexedDB si está disponible.
+Datos > Recuperar versiones permite volver a una copia anterior. El estado actual también se archiva.
+Datos > Descargar copia permite guardar un JSON en Archivos u otra ubicación.
+Para usar sin conexión, abre una vez con internet y verifica el estado en Datos.
+Las copias internas no garantizan la supervivencia si borras datos web o desinstalas; exporta copias periódicamente. No subas tus copias JSON a GitHub.
