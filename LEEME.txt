@@ -1,22 +1,6 @@
-MI MANTENIMIENTO — GitHub Pages V6 Color
-
-ACTUALIZACIÓN
-1. Guarda una copia JSON en Datos antes de actualizar la aplicación.
-2. Descomprime este ZIP e incorpora sus archivos a la raíz del mismo repositorio
-   GitHub Pages, sustituyendo los anteriores.
-3. No cambies la dirección del sitio: así el navegador conserva los datos locales.
-4. Abre de nuevo el enlace y actualiza la página. Si usas la aplicación instalada,
-   ciérrala y vuelve a abrirla con conexión.
-
-NOVEDADES
-- Navegación inferior con cuatro pestañas de anchura idéntica y colores propios.
-- Ajustes de ancho para iPhone, iPad, filtros, historial y formularios.
-- El cambio de pestaña vuelve al inicio de la pantalla.
-- Diseño más colorido, compacto y despejado.
-- Todas las máquinas, registros, tareas, frecuencias y copias conservan su formato.
-
-GUARDADO
-Los cambios confirmados se guardan automáticamente en el navegador o aplicación
-instalada. No necesitas una cuenta adicional. No se sincronizan entre dispositivos.
-Exporta copias JSON regularmente. No subas tus copias JSON a GitHub.
-El ZIP contiene únicamente el código y los iconos, no tus máquinas ni registros.
+MI MANTENIMIENTO · V7
+1. En tu aplicación actual, entra en Datos y exporta una copia JSON de seguridad.
+2. Descomprime este ZIP y sube los archivos a la raíz del mismo repositorio GitHub, sustituyendo los anteriores.
+3. Conserva el mismo enlace GitHub Pages. Espera al despliegue y vuelve a abrir la aplicación; si sigue mostrando la versión anterior, ciérrala y vuelve a abrirla.
+Los datos se guardan automáticamente en el navegador de cada dispositivo. No borres los datos de Safari.
+Novedades: selector de mes compacto, selección directa de año y mes, filtro Sin tareas y acceso rápido para programar trabajos.
