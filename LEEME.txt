@@ -1,7 +1,7 @@
-MI MANTENIMIENTO — GitHub Pages V5 Compacta
+MI MANTENIMIENTO — GitHub Pages V6 Color
 
 ACTUALIZACIÓN
-1. Antes de actualizar, abre la aplicación actual y descarga una copia JSON en Datos.
+1. Guarda una copia JSON en Datos antes de actualizar la aplicación.
 2. Descomprime este ZIP e incorpora sus archivos a la raíz del mismo repositorio
    GitHub Pages, sustituyendo los anteriores.
 3. No cambies la dirección del sitio: así el navegador conserva los datos locales.
@@ -9,12 +9,11 @@ ACTUALIZACIÓN
    ciérrala y vuelve a abrirla con conexión.
 
 NOVEDADES
-- Tarjetas compactas: 3 columnas en móviles de ancho habitual, 4-5 en pantallas
-  más grandes, con adaptación a pantallas estrechas.
-- Fichas desplegables reducidas, datos de la máquina accesibles en un segundo
-  desplegable y botones para editar, programar reparaciones y consultar historial.
-- Colores según estado, progreso y quincenas.
-- Todos los registros, equipos y trabajos mantienen el formato anterior.
+- Navegación inferior con cuatro pestañas de anchura idéntica y colores propios.
+- Ajustes de ancho para iPhone, iPad, filtros, historial y formularios.
+- El cambio de pestaña vuelve al inicio de la pantalla.
+- Diseño más colorido, compacto y despejado.
+- Todas las máquinas, registros, tareas, frecuencias y copias conservan su formato.
 
 GUARDADO
 Los cambios confirmados se guardan automáticamente en el navegador o aplicación

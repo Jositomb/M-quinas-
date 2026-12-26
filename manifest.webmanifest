@@ -8,10 +8,20 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "theme_color": "#133541",
-  "background_color": "#edf3f5",
+  "theme_color": "#17354f",
+  "background_color": "#edf3fb",
   "icons": [
-    {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
-    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
